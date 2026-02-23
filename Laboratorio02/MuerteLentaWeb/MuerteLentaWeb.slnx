@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="pe.com.muertelenta.bal/pe.com.muertelenta.bal.csproj" Id="8338ff8a-78b4-420e-a3b6-a93af77859f1" />
+  <Project Path="pe.com.muertelenta.bo/pe.com.muertelenta.bo.csproj" Id="01a33417-f6ba-4ed4-b5d2-2122919d6004" />
+  <Project Path="pe.com.muertelenta.dal/pe.com.muertelenta.dal.csproj" Id="d8d01768-8e52-4a4f-9e31-a8565aea306f" />
+  <Project Path="pe.com.muertelenta.ui/pe.com.muertelenta.ui.csproj" Id="2bc3d914-f25a-4525-8635-8119c389f3fd" />
+</Solution>

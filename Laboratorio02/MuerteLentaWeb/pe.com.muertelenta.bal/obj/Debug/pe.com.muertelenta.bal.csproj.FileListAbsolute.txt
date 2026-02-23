@@ -1,0 +1,11 @@
+D:\Laboratorios\Laboratorio1\Laboratorio02\MuerteLentaWeb\pe.com.muertelenta.bal\bin\Debug\pe.com.muertelenta.bal.dll
+D:\Laboratorios\Laboratorio1\Laboratorio02\MuerteLentaWeb\pe.com.muertelenta.bal\bin\Debug\pe.com.muertelenta.bal.pdb
+D:\Laboratorios\Laboratorio1\Laboratorio02\MuerteLentaWeb\pe.com.muertelenta.bal\obj\Debug\pe.com.muertelenta.bal.csproj.AssemblyReference.cache
+D:\Laboratorios\Laboratorio1\Laboratorio02\MuerteLentaWeb\pe.com.muertelenta.bal\obj\Debug\pe.com.muertelenta.bal.csproj.CoreCompileInputs.cache
+D:\Laboratorios\Laboratorio1\Laboratorio02\MuerteLentaWeb\pe.com.muertelenta.bal\obj\Debug\pe.com.muertelenta.bal.dll
+D:\Laboratorios\Laboratorio1\Laboratorio02\MuerteLentaWeb\pe.com.muertelenta.bal\obj\Debug\pe.com.muertelenta.bal.pdb
+D:\Laboratorios\Laboratorio1\Laboratorio02\MuerteLentaWeb\pe.com.muertelenta.bal\bin\Debug\pe.com.muertelenta.bo.dll
+D:\Laboratorios\Laboratorio1\Laboratorio02\MuerteLentaWeb\pe.com.muertelenta.bal\bin\Debug\pe.com.muertelenta.dal.dll
+D:\Laboratorios\Laboratorio1\Laboratorio02\MuerteLentaWeb\pe.com.muertelenta.bal\bin\Debug\pe.com.muertelenta.bo.pdb
+D:\Laboratorios\Laboratorio1\Laboratorio02\MuerteLentaWeb\pe.com.muertelenta.bal\bin\Debug\pe.com.muertelenta.dal.pdb
+D:\Laboratorios\Laboratorio1\Laboratorio02\MuerteLentaWeb\pe.com.muertelenta.bal\obj\Debug\pe.com.m.8F9257D0.Up2Date

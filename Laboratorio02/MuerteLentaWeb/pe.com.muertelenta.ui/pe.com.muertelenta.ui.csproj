@@ -1,0 +1,571 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{2BC3D914-F25A-4525-8635-8119C389F3FD}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>pe.com.muertelenta.ui</RootNamespace>
+    <AssemblyName>pe.com.muertelenta.ui</AssemblyName>
+    <TargetFrameworkVersion>v4.8.1</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort>44306</IISExpressSSLPort>
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="cliente\frmcliente.aspx" />
+    <Content Include="cliente\frmhabilitarcliente.aspx" />
+    <Content Include="css\main.css" />
+    <Content Include="css\util.css" />
+    <Content Include="detalleorden\frmdetalleorden.aspx" />
+    <Content Include="detalleorden\frmhabilitardetalleorden.aspx" />
+    <Content Include="distrito\frmdistrito.aspx" />
+    <Content Include="distrito\frmhabilitardistrito.aspx" />
+    <Content Include="empleado\frmempleado.aspx" />
+    <Content Include="empleado\frmhabilitarempleado.aspx" />
+    <Content Include="fonts\font-awesome-4.7.0\css\font-awesome.css" />
+    <Content Include="fonts\font-awesome-4.7.0\css\font-awesome.min.css" />
+    <Content Include="fonts\font-awesome-4.7.0\fonts\fontawesome-webfont.svg" />
+    <Content Include="fonts\font-awesome-4.7.0\HELP-US-OUT.txt" />
+    <Content Include="fonts\iconic\css\material-design-iconic-font.css" />
+    <Content Include="fonts\iconic\css\material-design-iconic-font.min.css" />
+    <Content Include="fonts\iconic\fonts\Material-Design-Iconic-Font.svg" />
+    <Content Include="fonts\Linearicons-Free-v1.0.0\icon-font.min.css" />
+    <Content Include="fonts\Linearicons-Free-v1.0.0\WebFont\Linearicons-Free.svg" />
+    <Content Include="fonts\ubuntu\UFL.txt" />
+    <Content Include="Global.asax" />
+    <Content Include="images\bg-01.jpg" />
+    <Content Include="images\icons\favicon.ico" />
+    <Content Include="index.aspx" />
+    <Content Include="js\main.js" />
+    <Content Include="menuprincipal.aspx" />
+    <Content Include="orden\frmhabilitarorden.aspx" />
+    <Content Include="orden\frmorden.aspx" />
+    <Content Include="pedido\frmlistarpedido.aspx" />
+    <Content Include="pedido\frmregistrarpedido.aspx" />
+    <Content Include="plantilla\assets\img\AdminLTEFullLogo.png" />
+    <Content Include="plantilla\assets\img\AdminLTELogo.png" />
+    <Content Include="plantilla\assets\img\avatar.png" />
+    <Content Include="plantilla\assets\img\avatar2.png" />
+    <Content Include="plantilla\assets\img\avatar3.png" />
+    <Content Include="plantilla\assets\img\avatar4.png" />
+    <Content Include="plantilla\assets\img\avatar5.png" />
+    <Content Include="plantilla\assets\img\boxed-bg.jpg" />
+    <Content Include="plantilla\assets\img\boxed-bg.png" />
+    <Content Include="plantilla\assets\img\credit\american-express.png" />
+    <Content Include="plantilla\assets\img\credit\cirrus.png" />
+    <Content Include="plantilla\assets\img\credit\mastercard.png" />
+    <Content Include="plantilla\assets\img\credit\paypal.png" />
+    <Content Include="plantilla\assets\img\credit\paypal2.png" />
+    <Content Include="plantilla\assets\img\credit\visa.png" />
+    <Content Include="plantilla\assets\img\default-150x150.png" />
+    <Content Include="plantilla\assets\img\icons.png" />
+    <Content Include="plantilla\assets\img\photo1.png" />
+    <Content Include="plantilla\assets\img\photo2.png" />
+    <Content Include="plantilla\assets\img\photo3.jpg" />
+    <Content Include="plantilla\assets\img\photo4.jpg" />
+    <Content Include="plantilla\assets\img\prod-1.jpg" />
+    <Content Include="plantilla\assets\img\prod-2.jpg" />
+    <Content Include="plantilla\assets\img\prod-3.jpg" />
+    <Content Include="plantilla\assets\img\prod-4.jpg" />
+    <Content Include="plantilla\assets\img\prod-5.jpg" />
+    <Content Include="plantilla\assets\img\user1-128x128.jpg" />
+    <Content Include="plantilla\assets\img\user2-160x160.jpg" />
+    <Content Include="plantilla\assets\img\user3-128x128.jpg" />
+    <Content Include="plantilla\assets\img\user4-128x128.jpg" />
+    <Content Include="plantilla\assets\img\user5-128x128.jpg" />
+    <Content Include="plantilla\assets\img\user6-128x128.jpg" />
+    <Content Include="plantilla\assets\img\user7-128x128.jpg" />
+    <Content Include="plantilla\assets\img\user8-128x128.jpg" />
+    <Content Include="plantilla\css\adminlte.css" />
+    <Content Include="plantilla\css\adminlte.min.css" />
+    <Content Include="plantilla\css\adminlte.rtl.css" />
+    <Content Include="plantilla\css\adminlte.rtl.min.css" />
+    <Content Include="plantilla\docs\browser-support.html" />
+    <Content Include="plantilla\docs\color-mode.html" />
+    <Content Include="plantilla\docs\components\main-header.html" />
+    <Content Include="plantilla\docs\components\main-sidebar.html" />
+    <Content Include="plantilla\docs\faq.html" />
+    <Content Include="plantilla\docs\how-to-contribute.html" />
+    <Content Include="plantilla\docs\introduction.html" />
+    <Content Include="plantilla\docs\javascript\pushmenu.html" />
+    <Content Include="plantilla\docs\javascript\treeview.html" />
+    <Content Include="plantilla\docs\layout.html" />
+    <Content Include="plantilla\docs\license.html" />
+    <Content Include="plantilla\examples\lockscreen.html" />
+    <Content Include="plantilla\examples\login-v2.html" />
+    <Content Include="plantilla\examples\login.html" />
+    <Content Include="plantilla\examples\register-v2.html" />
+    <Content Include="plantilla\examples\register.html" />
+    <Content Include="plantilla\forms\general.html" />
+    <Content Include="plantilla\generate\theme.html" />
+    <Content Include="plantilla\js\adminlte.js" />
+    <Content Include="plantilla\js\adminlte.min.js" />
+    <Content Include="plantilla\layout\collapsed-sidebar.html" />
+    <Content Include="plantilla\layout\fixed-complete.html" />
+    <Content Include="plantilla\layout\fixed-footer.html" />
+    <Content Include="plantilla\layout\fixed-header.html" />
+    <Content Include="plantilla\layout\fixed-sidebar.html" />
+    <Content Include="plantilla\layout\layout-custom-area.html" />
+    <Content Include="plantilla\layout\layout-rtl.html" />
+    <Content Include="plantilla\layout\logo-switch.html" />
+    <Content Include="plantilla\layout\sidebar-mini.html" />
+    <Content Include="plantilla\layout\unfixed-sidebar.html" />
+    <Content Include="plantilla\tables\simple.html" />
+    <Content Include="plantilla\UI\general.html" />
+    <Content Include="plantilla\UI\icons.html" />
+    <Content Include="plantilla\UI\timeline.html" />
+    <Content Include="plantilla\widgets\cards.html" />
+    <Content Include="plantilla\widgets\info-box.html" />
+    <Content Include="plantilla\widgets\small-box.html" />
+    <Content Include="plato\frmhabilitarplato.aspx" />
+    <Content Include="plato\frmplato.aspx" />
+    <Content Include="refrigerableplato\frmhabilitarrefrigerableplato.aspx" />
+    <Content Include="refrigerableplato\frmrefrigerableplato.aspx" />
+    <Content Include="rol\frmhabilitarrol.aspx" />
+    <Content Include="rol\frmrol.aspx" />
+    <Content Include="sexo\frmhabilitarsexo.aspx" />
+    <Content Include="sexo\frmsexo.aspx" />
+    <Content Include="tipodocumento\frmhabilitartipodocumento.aspx" />
+    <Content Include="tipodocumento\frmtipodocumento.aspx" />
+    <Content Include="tipoplato\frmhabilitartipoplato.aspx" />
+    <Content Include="tipoplato\frmtipoplato.aspx" />
+    <Content Include="vendor\animate\animate.css" />
+    <Content Include="vendor\animsition\css\animsition.css" />
+    <Content Include="vendor\animsition\css\animsition.min.css" />
+    <Content Include="vendor\animsition\js\animsition.js" />
+    <Content Include="vendor\animsition\js\animsition.min.js" />
+    <Content Include="vendor\bootstrap\css\bootstrap-grid.css" />
+    <Content Include="vendor\bootstrap\css\bootstrap-grid.min.css" />
+    <Content Include="vendor\bootstrap\css\bootstrap-reboot.css" />
+    <Content Include="vendor\bootstrap\css\bootstrap-reboot.min.css" />
+    <Content Include="vendor\bootstrap\css\bootstrap.css" />
+    <Content Include="vendor\bootstrap\css\bootstrap.min.css" />
+    <Content Include="vendor\bootstrap\js\bootstrap.js" />
+    <Content Include="vendor\bootstrap\js\bootstrap.min.js" />
+    <Content Include="vendor\bootstrap\js\popper.js" />
+    <Content Include="vendor\bootstrap\js\popper.min.js" />
+    <Content Include="vendor\bootstrap\js\tooltip.js" />
+    <Content Include="vendor\countdowntime\countdowntime.js" />
+    <Content Include="vendor\css-hamburgers\hamburgers.css" />
+    <Content Include="vendor\css-hamburgers\hamburgers.min.css" />
+    <Content Include="vendor\daterangepicker\daterangepicker.css" />
+    <Content Include="vendor\daterangepicker\daterangepicker.js" />
+    <Content Include="vendor\daterangepicker\moment.js" />
+    <Content Include="vendor\daterangepicker\moment.min.js" />
+    <Content Include="vendor\jquery\jquery-3.2.1.min.js" />
+    <Content Include="vendor\perfect-scrollbar\perfect-scrollbar.css" />
+    <Content Include="vendor\perfect-scrollbar\perfect-scrollbar.min.js" />
+    <Content Include="vendor\select2\select2.css" />
+    <Content Include="vendor\select2\select2.js" />
+    <Content Include="vendor\select2\select2.min.css" />
+    <Content Include="vendor\select2\select2.min.js" />
+    <Content Include="Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="cliente\frmcliente.aspx.cs">
+      <DependentUpon>frmcliente.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="cliente\frmcliente.aspx.designer.cs">
+      <DependentUpon>frmcliente.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="cliente\frmhabilitarcliente.aspx.cs">
+      <DependentUpon>frmhabilitarcliente.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="cliente\frmhabilitarcliente.aspx.designer.cs">
+      <DependentUpon>frmhabilitarcliente.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="detalleorden\frmdetalleorden.aspx.cs">
+      <DependentUpon>frmdetalleorden.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="detalleorden\frmdetalleorden.aspx.designer.cs">
+      <DependentUpon>frmdetalleorden.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="detalleorden\frmhabilitardetalleorden.aspx.cs">
+      <DependentUpon>frmhabilitardetalleorden.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="detalleorden\frmhabilitardetalleorden.aspx.designer.cs">
+      <DependentUpon>frmhabilitardetalleorden.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="distrito\frmdistrito.aspx.cs">
+      <DependentUpon>frmdistrito.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="distrito\frmdistrito.aspx.designer.cs">
+      <DependentUpon>frmdistrito.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="distrito\frmhabilitardistrito.aspx.cs">
+      <DependentUpon>frmhabilitardistrito.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="distrito\frmhabilitardistrito.aspx.designer.cs">
+      <DependentUpon>frmhabilitardistrito.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="empleado\frmempleado.aspx.cs">
+      <DependentUpon>frmempleado.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="empleado\frmempleado.aspx.designer.cs">
+      <DependentUpon>frmempleado.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="empleado\frmhabilitarempleado.aspx.cs">
+      <DependentUpon>frmhabilitarempleado.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="empleado\frmhabilitarempleado.aspx.designer.cs">
+      <DependentUpon>frmhabilitarempleado.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="index.aspx.cs">
+      <DependentUpon>index.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="index.aspx.designer.cs">
+      <DependentUpon>index.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="menuprincipal.aspx.cs">
+      <DependentUpon>menuprincipal.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="menuprincipal.aspx.designer.cs">
+      <DependentUpon>menuprincipal.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="orden\frmhabilitarorden.aspx.cs">
+      <DependentUpon>frmhabilitarorden.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="orden\frmhabilitarorden.aspx.designer.cs">
+      <DependentUpon>frmhabilitarorden.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="orden\frmorden.aspx.cs">
+      <DependentUpon>frmorden.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="orden\frmorden.aspx.designer.cs">
+      <DependentUpon>frmorden.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="pedido\frmlistarpedido.aspx.cs">
+      <DependentUpon>frmlistarpedido.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="pedido\frmlistarpedido.aspx.designer.cs">
+      <DependentUpon>frmlistarpedido.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="pedido\frmregistrarpedido.aspx.cs">
+      <DependentUpon>frmregistrarpedido.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="pedido\frmregistrarpedido.aspx.designer.cs">
+      <DependentUpon>frmregistrarpedido.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Plantilla.Master.cs">
+      <DependentUpon>Plantilla.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Plantilla.Master.designer.cs">
+      <DependentUpon>Plantilla.Master</DependentUpon>
+    </Compile>
+    <Compile Include="plato\frmhabilitarplato.aspx.cs">
+      <DependentUpon>frmhabilitarplato.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="plato\frmhabilitarplato.aspx.designer.cs">
+      <DependentUpon>frmhabilitarplato.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="plato\frmplato.aspx.cs">
+      <DependentUpon>frmplato.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="plato\frmplato.aspx.designer.cs">
+      <DependentUpon>frmplato.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="refrigerableplato\frmhabilitarrefrigerableplato.aspx.cs">
+      <DependentUpon>frmhabilitarrefrigerableplato.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="refrigerableplato\frmhabilitarrefrigerableplato.aspx.designer.cs">
+      <DependentUpon>frmhabilitarrefrigerableplato.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="refrigerableplato\frmrefrigerableplato.aspx.cs">
+      <DependentUpon>frmrefrigerableplato.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="refrigerableplato\frmrefrigerableplato.aspx.designer.cs">
+      <DependentUpon>frmrefrigerableplato.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="rol\frmhabilitarrol.aspx.cs">
+      <DependentUpon>frmhabilitarrol.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="rol\frmhabilitarrol.aspx.designer.cs">
+      <DependentUpon>frmhabilitarrol.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="rol\frmrol.aspx.cs">
+      <DependentUpon>frmrol.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="rol\frmrol.aspx.designer.cs">
+      <DependentUpon>frmrol.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="sexo\frmhabilitarsexo.aspx.cs">
+      <DependentUpon>frmhabilitarsexo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="sexo\frmhabilitarsexo.aspx.designer.cs">
+      <DependentUpon>frmhabilitarsexo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="sexo\frmsexo.aspx.cs">
+      <DependentUpon>frmsexo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="sexo\frmsexo.aspx.designer.cs">
+      <DependentUpon>frmsexo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="test\ClienteDALTest.cs" />
+    <Compile Include="test\ConexcionTest.cs" />
+    <Compile Include="test\DetalleOrdenDALTest.cs" />
+    <Compile Include="test\DistritoDALTest.cs" />
+    <Compile Include="test\EmpleadoDALTest.cs" />
+    <Compile Include="test\OrdenDALTest.cs" />
+    <Compile Include="test\PlatoDALTest.cs" />
+    <Compile Include="test\RefrigerablePlatoDALTest.cs" />
+    <Compile Include="test\RolDALTest.cs" />
+    <Compile Include="test\SexoDALTest.cs" />
+    <Compile Include="test\TipoDocumentoDALTest.cs" />
+    <Compile Include="test\TipoPlatoDALTest.cs" />
+    <Compile Include="tipodocumento\frmhabilitartipodocumento.aspx.cs">
+      <DependentUpon>frmhabilitartipodocumento.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="tipodocumento\frmhabilitartipodocumento.aspx.designer.cs">
+      <DependentUpon>frmhabilitartipodocumento.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="tipodocumento\frmtipodocumento.aspx.cs">
+      <DependentUpon>frmtipodocumento.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="tipodocumento\frmtipodocumento.aspx.designer.cs">
+      <DependentUpon>frmtipodocumento.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="tipoplato\frmhabilitartipoplato.aspx.cs">
+      <DependentUpon>frmhabilitartipoplato.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="tipoplato\frmhabilitartipoplato.aspx.designer.cs">
+      <DependentUpon>frmhabilitartipoplato.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="tipoplato\frmtipoplato.aspx.cs">
+      <DependentUpon>frmtipoplato.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="tipoplato\frmtipoplato.aspx.designer.cs">
+      <DependentUpon>frmtipoplato.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="fonts\font-awesome-4.7.0\fonts\fontawesome-webfont.eot" />
+    <Content Include="fonts\font-awesome-4.7.0\fonts\fontawesome-webfont.ttf" />
+    <Content Include="fonts\font-awesome-4.7.0\fonts\fontawesome-webfont.woff" />
+    <Content Include="fonts\font-awesome-4.7.0\fonts\fontawesome-webfont.woff2" />
+    <Content Include="fonts\font-awesome-4.7.0\fonts\FontAwesome.otf" />
+    <Content Include="fonts\font-awesome-4.7.0\less\animated.less" />
+    <Content Include="fonts\font-awesome-4.7.0\less\bordered-pulled.less" />
+    <Content Include="fonts\font-awesome-4.7.0\less\core.less" />
+    <Content Include="fonts\font-awesome-4.7.0\less\fixed-width.less" />
+    <Content Include="fonts\font-awesome-4.7.0\less\font-awesome.less" />
+    <Content Include="fonts\font-awesome-4.7.0\less\icons.less" />
+    <Content Include="fonts\font-awesome-4.7.0\less\larger.less" />
+    <Content Include="fonts\font-awesome-4.7.0\less\list.less" />
+    <Content Include="fonts\font-awesome-4.7.0\less\mixins.less" />
+    <Content Include="fonts\font-awesome-4.7.0\less\path.less" />
+    <Content Include="fonts\font-awesome-4.7.0\less\rotated-flipped.less" />
+    <Content Include="fonts\font-awesome-4.7.0\less\screen-reader.less" />
+    <Content Include="fonts\font-awesome-4.7.0\less\stacked.less" />
+    <Content Include="fonts\font-awesome-4.7.0\less\variables.less" />
+    <Content Include="fonts\font-awesome-4.7.0\scss\font-awesome.scss" />
+    <Content Include="fonts\font-awesome-4.7.0\scss\_animated.scss" />
+    <Content Include="fonts\font-awesome-4.7.0\scss\_bordered-pulled.scss" />
+    <Content Include="fonts\font-awesome-4.7.0\scss\_core.scss" />
+    <Content Include="fonts\font-awesome-4.7.0\scss\_fixed-width.scss" />
+    <Content Include="fonts\font-awesome-4.7.0\scss\_icons.scss" />
+    <Content Include="fonts\font-awesome-4.7.0\scss\_larger.scss" />
+    <Content Include="fonts\font-awesome-4.7.0\scss\_list.scss" />
+    <Content Include="fonts\font-awesome-4.7.0\scss\_mixins.scss" />
+    <Content Include="fonts\font-awesome-4.7.0\scss\_path.scss" />
+    <Content Include="fonts\font-awesome-4.7.0\scss\_rotated-flipped.scss" />
+    <Content Include="fonts\font-awesome-4.7.0\scss\_screen-reader.scss" />
+    <Content Include="fonts\font-awesome-4.7.0\scss\_stacked.scss" />
+    <Content Include="fonts\font-awesome-4.7.0\scss\_variables.scss" />
+    <Content Include="fonts\iconic\fonts\Material-Design-Iconic-Font.eot" />
+    <Content Include="fonts\iconic\fonts\Material-Design-Iconic-Font.ttf" />
+    <Content Include="fonts\iconic\fonts\Material-Design-Iconic-Font.woff" />
+    <Content Include="fonts\iconic\fonts\Material-Design-Iconic-Font.woff2" />
+    <Content Include="fonts\Linearicons-Free-v1.0.0\WebFont\Linearicons-Free.eot" />
+    <Content Include="fonts\Linearicons-Free-v1.0.0\WebFont\Linearicons-Free.ttf" />
+    <Content Include="fonts\Linearicons-Free-v1.0.0\WebFont\Linearicons-Free.woff" />
+    <Content Include="fonts\Linearicons-Free-v1.0.0\WebFont\Linearicons-Free.woff2" />
+    <Content Include="fonts\poppins\Poppins-Black.ttf" />
+    <Content Include="fonts\poppins\Poppins-BlackItalic.ttf" />
+    <Content Include="fonts\poppins\Poppins-Bold.ttf" />
+    <Content Include="fonts\poppins\Poppins-BoldItalic.ttf" />
+    <Content Include="fonts\poppins\Poppins-ExtraBold.ttf" />
+    <Content Include="fonts\poppins\Poppins-ExtraBoldItalic.ttf" />
+    <Content Include="fonts\poppins\Poppins-ExtraLight.ttf" />
+    <Content Include="fonts\poppins\Poppins-ExtraLightItalic.ttf" />
+    <Content Include="fonts\poppins\Poppins-Italic.ttf" />
+    <Content Include="fonts\poppins\Poppins-Light.ttf" />
+    <Content Include="fonts\poppins\Poppins-LightItalic.ttf" />
+    <Content Include="fonts\poppins\Poppins-Medium.ttf" />
+    <Content Include="fonts\poppins\Poppins-MediumItalic.ttf" />
+    <Content Include="fonts\poppins\Poppins-Regular.ttf" />
+    <Content Include="fonts\poppins\Poppins-SemiBold.ttf" />
+    <Content Include="fonts\poppins\Poppins-SemiBoldItalic.ttf" />
+    <Content Include="fonts\poppins\Poppins-Thin.ttf" />
+    <Content Include="fonts\poppins\Poppins-ThinItalic.ttf" />
+    <Content Include="fonts\ubuntu\Ubuntu-Bold.ttf" />
+    <Content Include="fonts\ubuntu\Ubuntu-BoldItalic.ttf" />
+    <Content Include="fonts\ubuntu\Ubuntu-Italic.ttf" />
+    <Content Include="fonts\ubuntu\Ubuntu-Light.ttf" />
+    <Content Include="fonts\ubuntu\Ubuntu-LightItalic.ttf" />
+    <Content Include="fonts\ubuntu\Ubuntu-Medium.ttf" />
+    <Content Include="fonts\ubuntu\Ubuntu-MediumItalic.ttf" />
+    <Content Include="fonts\ubuntu\Ubuntu-Regular.ttf" />
+    <None Include="packages.config" />
+    <Content Include="Plantilla.Master" />
+    <Content Include="vendor\bootstrap\css\bootstrap-grid.css.map" />
+    <Content Include="vendor\bootstrap\css\bootstrap-grid.min.css.map" />
+    <Content Include="vendor\bootstrap\css\bootstrap-reboot.css.map" />
+    <Content Include="vendor\bootstrap\css\bootstrap-reboot.min.css.map" />
+    <Content Include="vendor\bootstrap\css\bootstrap.css.map" />
+    <Content Include="vendor\bootstrap\css\bootstrap.min.css.map" />
+    <Content Include="plantilla\css\adminlte.css.map" />
+    <Content Include="plantilla\css\adminlte.min.css.map" />
+    <Content Include="plantilla\css\adminlte.rtl.css.map" />
+    <Content Include="plantilla\css\adminlte.rtl.min.css.map" />
+    <Content Include="plantilla\js\adminlte.js.map" />
+    <Content Include="plantilla\js\adminlte.min.js.map" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\" />
+    <Folder Include="Models\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\pe.com.muertelenta.bal\pe.com.muertelenta.bal.csproj">
+      <Project>{8338FF8A-78B4-420E-A3B6-A93AF77859F1}</Project>
+      <Name>pe.com.muertelenta.bal</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\pe.com.muertelenta.bo\pe.com.muertelenta.bo.csproj">
+      <Project>{01A33417-F6BA-4ED4-B5D2-2122919D6004}</Project>
+      <Name>pe.com.muertelenta.bo</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\pe.com.muertelenta.dal\pe.com.muertelenta.dal.csproj">
+      <Project>{d8d01768-8e52-4a4f-9e31-a8565aea306f}</Project>
+      <Name>pe.com.muertelenta.dal</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>58368</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>https://localhost:44306/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+</Project>

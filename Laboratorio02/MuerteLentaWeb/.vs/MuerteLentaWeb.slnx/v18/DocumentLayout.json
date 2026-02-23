@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Laboratorios\\Laboratorio1\\Laboratorio02\\MuerteLentaWeb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{01A33417-F6BA-4ED4-B5D2-2122919D6004}|pe.com.muertelenta.bo\\pe.com.muertelenta.bo.csproj|d:\\laboratorios\\laboratorio1\\laboratorio02\\muertelentaweb\\pe.com.muertelenta.bo\\empleadobo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01A33417-F6BA-4ED4-B5D2-2122919D6004}|pe.com.muertelenta.bo\\pe.com.muertelenta.bo.csproj|solutionrelative:pe.com.muertelenta.bo\\empleadobo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BC3D914-F25A-4525-8635-8119C389F3FD}|pe.com.muertelenta.ui\\pe.com.muertelenta.ui.csproj|d:\\laboratorios\\laboratorio1\\laboratorio02\\muertelentaweb\\pe.com.muertelenta.ui\\test\\ordendaltest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BC3D914-F25A-4525-8635-8119C389F3FD}|pe.com.muertelenta.ui\\pe.com.muertelenta.ui.csproj|solutionrelative:pe.com.muertelenta.ui\\test\\ordendaltest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8D01768-8E52-4A4F-9E31-A8565AEA306F}|pe.com.muertelenta.dal\\pe.com.muertelenta.dal.csproj|d:\\laboratorios\\laboratorio1\\laboratorio02\\muertelentaweb\\pe.com.muertelenta.dal\\ordendal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8D01768-8E52-4A4F-9E31-A8565AEA306F}|pe.com.muertelenta.dal\\pe.com.muertelenta.dal.csproj|solutionrelative:pe.com.muertelenta.dal\\ordendal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8338FF8A-78B4-420E-A3B6-A93AF77859F1}|pe.com.muertelenta.bal\\pe.com.muertelenta.bal.csproj|d:\\laboratorios\\laboratorio1\\laboratorio02\\muertelentaweb\\pe.com.muertelenta.bal\\ordenbal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8338FF8A-78B4-420E-A3B6-A93AF77859F1}|pe.com.muertelenta.bal\\pe.com.muertelenta.bal.csproj|solutionrelative:pe.com.muertelenta.bal\\ordenbal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01A33417-F6BA-4ED4-B5D2-2122919D6004}|pe.com.muertelenta.bo\\pe.com.muertelenta.bo.csproj|d:\\laboratorios\\laboratorio1\\laboratorio02\\muertelentaweb\\pe.com.muertelenta.bo\\ordenbo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01A33417-F6BA-4ED4-B5D2-2122919D6004}|pe.com.muertelenta.bo\\pe.com.muertelenta.bo.csproj|solutionrelative:pe.com.muertelenta.bo\\ordenbo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BC3D914-F25A-4525-8635-8119C389F3FD}|pe.com.muertelenta.ui\\pe.com.muertelenta.ui.csproj|d:\\laboratorios\\laboratorio1\\laboratorio02\\muertelentaweb\\pe.com.muertelenta.ui\\test\\empleadodaltest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BC3D914-F25A-4525-8635-8119C389F3FD}|pe.com.muertelenta.ui\\pe.com.muertelenta.ui.csproj|solutionrelative:pe.com.muertelenta.ui\\test\\empleadodaltest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmpleadoBO.cs",
+              "DocumentMoniker": "D:\\Laboratorios\\Laboratorio1\\Laboratorio02\\MuerteLentaWeb\\pe.com.muertelenta.bo\\EmpleadoBO.cs",
+              "RelativeDocumentMoniker": "pe.com.muertelenta.bo\\EmpleadoBO.cs",
+              "ToolTip": "D:\\Laboratorios\\Laboratorio1\\Laboratorio02\\MuerteLentaWeb\\pe.com.muertelenta.bo\\EmpleadoBO.cs",
+              "RelativeToolTip": "pe.com.muertelenta.bo\\EmpleadoBO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T18:02:52.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmpleadoDALTest.cs",
+              "DocumentMoniker": "D:\\Laboratorios\\Laboratorio1\\Laboratorio02\\MuerteLentaWeb\\pe.com.muertelenta.ui\\test\\EmpleadoDALTest.cs",
+              "RelativeDocumentMoniker": "pe.com.muertelenta.ui\\test\\EmpleadoDALTest.cs",
+              "ToolTip": "D:\\Laboratorios\\Laboratorio1\\Laboratorio02\\MuerteLentaWeb\\pe.com.muertelenta.ui\\test\\EmpleadoDALTest.cs",
+              "RelativeToolTip": "pe.com.muertelenta.ui\\test\\EmpleadoDALTest.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T17:55:45.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrdenBAL.cs",
+              "DocumentMoniker": "D:\\Laboratorios\\Laboratorio1\\Laboratorio02\\MuerteLentaWeb\\pe.com.muertelenta.bal\\OrdenBAL.cs",
+              "RelativeDocumentMoniker": "pe.com.muertelenta.bal\\OrdenBAL.cs",
+              "ToolTip": "D:\\Laboratorios\\Laboratorio1\\Laboratorio02\\MuerteLentaWeb\\pe.com.muertelenta.bal\\OrdenBAL.cs*",
+              "RelativeToolTip": "pe.com.muertelenta.bal\\OrdenBAL.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T18:00:25.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrdenBO.cs",
+              "DocumentMoniker": "D:\\Laboratorios\\Laboratorio1\\Laboratorio02\\MuerteLentaWeb\\pe.com.muertelenta.bo\\OrdenBO.cs",
+              "RelativeDocumentMoniker": "pe.com.muertelenta.bo\\OrdenBO.cs",
+              "ToolTip": "D:\\Laboratorios\\Laboratorio1\\Laboratorio02\\MuerteLentaWeb\\pe.com.muertelenta.bo\\OrdenBO.cs",
+              "RelativeToolTip": "pe.com.muertelenta.bo\\OrdenBO.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T17:57:15.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrdenDAL.cs",
+              "DocumentMoniker": "D:\\Laboratorios\\Laboratorio1\\Laboratorio02\\MuerteLentaWeb\\pe.com.muertelenta.dal\\OrdenDAL.cs",
+              "RelativeDocumentMoniker": "pe.com.muertelenta.dal\\OrdenDAL.cs",
+              "ToolTip": "D:\\Laboratorios\\Laboratorio1\\Laboratorio02\\MuerteLentaWeb\\pe.com.muertelenta.dal\\OrdenDAL.cs*",
+              "RelativeToolTip": "pe.com.muertelenta.dal\\OrdenDAL.cs*",
+              "ViewState": "AgIAABMAAAAAAAAAAAA1wDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T17:56:46.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrdenDALTest.cs",
+              "DocumentMoniker": "D:\\Laboratorios\\Laboratorio1\\Laboratorio02\\MuerteLentaWeb\\pe.com.muertelenta.ui\\test\\OrdenDALTest.cs",
+              "RelativeDocumentMoniker": "pe.com.muertelenta.ui\\test\\OrdenDALTest.cs",
+              "ToolTip": "D:\\Laboratorios\\Laboratorio1\\Laboratorio02\\MuerteLentaWeb\\pe.com.muertelenta.ui\\test\\OrdenDALTest.cs",
+              "RelativeToolTip": "pe.com.muertelenta.ui\\test\\OrdenDALTest.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAmwEMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T17:56:12.182Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

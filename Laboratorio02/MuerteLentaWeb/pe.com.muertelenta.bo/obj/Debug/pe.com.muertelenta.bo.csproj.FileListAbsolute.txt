@@ -1,0 +1,6 @@
+D:\Laboratorios\Laboratorio1\Laboratorio02\MuerteLentaWeb\pe.com.muertelenta.bo\bin\Debug\pe.com.muertelenta.bo.dll
+D:\Laboratorios\Laboratorio1\Laboratorio02\MuerteLentaWeb\pe.com.muertelenta.bo\bin\Debug\pe.com.muertelenta.bo.pdb
+D:\Laboratorios\Laboratorio1\Laboratorio02\MuerteLentaWeb\pe.com.muertelenta.bo\obj\Debug\pe.com.muertelenta.bo.csproj.AssemblyReference.cache
+D:\Laboratorios\Laboratorio1\Laboratorio02\MuerteLentaWeb\pe.com.muertelenta.bo\obj\Debug\pe.com.muertelenta.bo.csproj.CoreCompileInputs.cache
+D:\Laboratorios\Laboratorio1\Laboratorio02\MuerteLentaWeb\pe.com.muertelenta.bo\obj\Debug\pe.com.muertelenta.bo.dll
+D:\Laboratorios\Laboratorio1\Laboratorio02\MuerteLentaWeb\pe.com.muertelenta.bo\obj\Debug\pe.com.muertelenta.bo.pdb
